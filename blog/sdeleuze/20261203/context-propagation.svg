@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="108" viewBox="0 0 680 108">
+  <polyline points="226.67,6 226.67,102" fill="none" stroke="#E1E7E7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <polyline points="453.33,6 453.33,102" fill="none" stroke="#E1E7E7" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <text x="117.33" y="15" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#141717" text-anchor="end">DELEGATED</text>
+  <text x="122.33" y="15" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6A737D" text-anchor="start">(default)</text>
+  <rect x="14" y="26" width="52" height="58" rx="6" fill="#FFFFFF" stroke="#C9D3D3" stroke-width="1.5"/>
+  <rect x="22" y="35" width="36" height="4.5" rx="1.5" fill="#C9D3D3" stroke="none" stroke-width="1.5"/>
+  <rect x="22" y="43" width="36" height="4.5" rx="1.5" fill="#C9D3D3" stroke="none" stroke-width="1.5"/>
+  <rect x="22" y="51" width="36" height="4.5" rx="1.5" fill="#C9D3D3" stroke="none" stroke-width="1.5"/>
+  <rect x="22" y="59" width="36" height="4.5" rx="1.5" fill="#5CA830" stroke="none" stroke-width="1.5"/>
+  <rect x="22" y="67" width="36" height="4.5" rx="1.5" fill="#5CA830" stroke="none" stroke-width="1.5"/>
+  <rect x="160.67" y="26" width="52" height="58" rx="6" fill="#FFFFFF" stroke="#C9D3D3" stroke-width="1.5"/>
+  <rect x="168.67" y="35" width="36" height="4.5" rx="1.5" fill="#C9D3D3" stroke="none" stroke-width="1.5"/>
+  <rect x="168.67" y="43" width="36" height="4.5" rx="1.5" fill="#C9D3D3" stroke="none" stroke-width="1.5"/>
+  <rect x="168.67" y="51" width="36" height="4.5" rx="1.5" fill="#C9D3D3" stroke="none" stroke-width="1.5"/>
+  <rect x="168.67" y="59" width="36" height="4.5" rx="1.5" fill="#5CA830" stroke="none" stroke-width="1.5"/>
+  <rect x="168.67" y="67" width="36" height="4.5" rx="1.5" fill="#5CA830" stroke="none" stroke-width="1.5"/>
+  <rect x="168.67" y="75" width="36" height="4.5" rx="1.5" fill="#5CA830" stroke="none" stroke-width="1.5"/>
+  <text x="40" y="102" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6A737D" text-anchor="middle">parent</text>
+  <text x="186.67" y="102" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6A737D" text-anchor="middle">subagent</text>
+  <polyline points="72,42 146.67,42" fill="none" stroke="#4A5258" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="154.67,42 144.67,47 144.67,37" fill="#4A5258"/>
+  <text x="113.33" y="35" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6A737D" text-anchor="middle">copy</text>
+  <polyline points="154.67,62 80,62" fill="none" stroke="#4A5258" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="72,62 82,57 82,67" fill="#4A5258"/>
+  <text x="113.33" y="79" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#6A737D" text-anchor="middle">request +</text>
+  <text x="113.33" y="92" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#6A737D" text-anchor="middle">final answer</text>
+  <text x="340" y="15" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#141717" text-anchor="middle">FORKED</text>
+  <rect x="240.67" y="26" width="52" height="58" rx="6" fill="#FFFFFF" stroke="#C9D3D3" stroke-width="1.5"/>
+  <rect x="248.67" y="35" width="36" height="4.5" rx="1.5" fill="#C9D3D3" stroke="none" stroke-width="1.5"/>
+  <rect x="248.67" y="43" width="36" height="4.5" rx="1.5" fill="#C9D3D3" stroke="none" stroke-width="1.5"/>
+  <rect x="248.67" y="51" width="36" height="4.5" rx="1.5" fill="#C9D3D3" stroke="none" stroke-width="1.5"/>
+  <rect x="387.33" y="26" width="52" height="58" rx="6" fill="#FFFFFF" stroke="#C9D3D3" stroke-width="1.5"/>
+  <rect x="395.33" y="35" width="36" height="4.5" rx="1.5" fill="#C9D3D3" stroke="none" stroke-width="1.5"/>
+  <rect x="395.33" y="43" width="36" height="4.5" rx="1.5" fill="#C9D3D3" stroke="none" stroke-width="1.5"/>
+  <rect x="395.33" y="51" width="36" height="4.5" rx="1.5" fill="#C9D3D3" stroke="none" stroke-width="1.5"/>
+  <rect x="395.33" y="59" width="36" height="4.5" rx="1.5" fill="#5CA830" stroke="none" stroke-width="1.5"/>
+  <rect x="395.33" y="67" width="36" height="4.5" rx="1.5" fill="#5CA830" stroke="none" stroke-width="1.5"/>
+  <rect x="395.33" y="75" width="36" height="4.5" rx="1.5" fill="#5CA830" stroke="none" stroke-width="1.5"/>
+  <text x="266.67" y="102" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6A737D" text-anchor="middle">parent</text>
+  <text x="413.33" y="102" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6A737D" text-anchor="middle">subagent</text>
+  <polyline points="298.67,42 373.33,42" fill="none" stroke="#4A5258" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="381.33,42 371.33,47 371.33,37" fill="#4A5258"/>
+  <text x="340" y="35" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6A737D" text-anchor="middle">copy</text>
+  <polyline points="381.33,62 298.67,62" fill="none" stroke="#A3ABB1" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="5 4"/>
+  <circle cx="340" cy="62" r="8" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+  <text x="340" y="67" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="bold" fill="#CC2339" text-anchor="middle">×</text>
+  <text x="340" y="85" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#6A737D" text-anchor="middle">nothing back</text>
+  <text x="566.67" y="15" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#141717" text-anchor="middle">ISOLATED</text>
+  <rect x="467.33" y="26" width="52" height="58" rx="6" fill="#FFFFFF" stroke="#C9D3D3" stroke-width="1.5"/>
+  <rect x="475.33" y="35" width="36" height="4.5" rx="1.5" fill="#C9D3D3" stroke="none" stroke-width="1.5"/>
+  <rect x="475.33" y="43" width="36" height="4.5" rx="1.5" fill="#C9D3D3" stroke="none" stroke-width="1.5"/>
+  <rect x="475.33" y="51" width="36" height="4.5" rx="1.5" fill="#C9D3D3" stroke="none" stroke-width="1.5"/>
+  <rect x="614" y="26" width="52" height="58" rx="6" fill="#FFFFFF" stroke="#C9D3D3" stroke-width="1.5"/>
+  <rect x="622" y="35" width="36" height="4.5" rx="1.5" fill="#5CA830" stroke="none" stroke-width="1.5"/>
+  <rect x="622" y="43" width="36" height="4.5" rx="1.5" fill="#5CA830" stroke="none" stroke-width="1.5"/>
+  <rect x="622" y="51" width="36" height="4.5" rx="1.5" fill="#5CA830" stroke="none" stroke-width="1.5"/>
+  <text x="493.33" y="102" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6A737D" text-anchor="middle">parent</text>
+  <text x="640" y="102" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6A737D" text-anchor="middle">subagent</text>
+  <text x="566.67" y="60" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" fill="#6A737D" text-anchor="middle" font-style="italic">black box</text>
+</svg>

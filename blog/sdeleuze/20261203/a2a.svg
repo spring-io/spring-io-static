@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="530" height="404" viewBox="0 0 530 404">
+  <rect x="1" y="1" width="248" height="402" rx="12" fill="#F6F8F8" stroke="#D5DDDD" stroke-width="1.2"/>
+  <text x="17" y="27" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#141717" text-anchor="start">Your Spring application</text>
+  <rect x="15" y="39" width="220" height="82" rx="10" fill="#FFFFFF" stroke="#D5DDDD" stroke-width="1.2"/>
+  <text x="29" y="59" font-family="Roboto Mono, Menlo, monospace" font-size="13.5" font-weight="bold" fill="#141717" text-anchor="start">ModelGraphAgent</text>
+  <rect x="29" y="69" width="192" height="42" rx="8" fill="#FFFFFF" stroke="#5CA830" stroke-width="2"/>
+  <text x="125" y="88.22" font-family="Roboto Mono, Menlo, monospace" font-size="14" font-weight="bold" fill="#141717" text-anchor="middle">A2ARemoteAgent</text>
+  <text x="125" y="101.86" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6A737D" text-anchor="middle">as a node or a tool</text>
+  <rect x="15" y="131" width="220" height="82" rx="10" fill="#FFFFFF" stroke="#D5DDDD" stroke-width="1.2"/>
+  <text x="29" y="151" font-family="Roboto Mono, Menlo, monospace" font-size="13.5" font-weight="bold" fill="#141717" text-anchor="start">ChatClient</text>
+  <rect x="29" y="161" width="192" height="42" rx="8" fill="#FFFFFF" stroke="#5CA830" stroke-width="2"/>
+  <text x="125" y="180.22" font-family="Roboto Mono, Menlo, monospace" font-size="14" font-weight="bold" fill="#141717" text-anchor="middle">A2ARemoteAgent</text>
+  <text x="125" y="193.86" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#6A737D" text-anchor="middle">as a tool</text>
+  <rect x="15" y="223" width="220" height="170" rx="8" fill="#5CA830" stroke="none" stroke-width="1.5"/>
+  <text x="125" y="245" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">any Agent&lt;I, O&gt;</text>
+  <text x="125" y="263" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#FFFFFF" text-anchor="middle">exposed as an A2A server</text>
+  <rect x="29" y="275" width="192" height="30" rx="6" fill="#FFFFFF" stroke="none"/>
+  <text x="125" y="294.5" font-family="Roboto Mono, Menlo, monospace" font-size="13" font-weight="bold" fill="#141717" text-anchor="middle">GraphAgent</text>
+  <rect x="29" y="313" width="192" height="30" rx="6" fill="#FFFFFF" stroke="none"/>
+  <text x="125" y="332.5" font-family="Roboto Mono, Menlo, monospace" font-size="13" font-weight="bold" fill="#141717" text-anchor="middle">ModelGraphAgent</text>
+  <rect x="29" y="351" width="192" height="30" rx="6" fill="#FFFFFF" stroke="none"/>
+  <text x="125" y="370.5" font-family="Roboto Mono, Menlo, monospace" font-size="13" font-weight="bold" fill="#141717" text-anchor="middle">ChatClientAgent</text>
+  <rect x="327" y="39" width="202" height="174" rx="8" fill="#EBF0F0" stroke="#C9D3D3" stroke-width="1.5"/>
+  <text x="428" y="123.4" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" fill="#141717" text-anchor="middle">remote agent</text>
+  <text x="428" y="137.4" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="normal" fill="#6A737D" text-anchor="middle">any stack</text>
+  <rect x="327" y="223" width="202" height="170" rx="8" fill="#FFFFFF" stroke="#C9D3D3" stroke-width="1.5" stroke-dasharray="6 4"/>
+  <text x="428" y="313" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" fill="#6A737D" text-anchor="middle">other agents and platforms</text>
+  <polyline points="221,90 319,90" fill="none" stroke="#5CA830" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="327,90 317,95 317,85" fill="#5CA830"/>
+  <text x="274" y="82" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5CA830" text-anchor="middle">A2A</text>
+  <polyline points="221,182 319,182" fill="none" stroke="#5CA830" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="327,182 317,187 317,177" fill="#5CA830"/>
+  <text x="274" y="174" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5CA830" text-anchor="middle">A2A</text>
+  <polyline points="327,308 245,308" fill="none" stroke="#5CA830" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="235,308 245,303 245,313" fill="#5CA830"/>
+  <text x="274" y="301" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="14" font-weight="bold" fill="#5CA830" text-anchor="middle">A2A</text>
+</svg>

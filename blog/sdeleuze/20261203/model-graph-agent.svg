@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="142" viewBox="0 0 680 142">
+  <rect x="0" y="27" width="56" height="28" rx="14" fill="#1B1F23" stroke="none" stroke-width="1.5"/>
+  <text x="28" y="45.5" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">START</text>
+  <rect x="68" y="1" width="364" height="140" rx="10" fill="#F6F8F8" stroke="#D5DDDD" stroke-width="1.2"/>
+  <text x="80" y="16" font-family="Roboto Mono, Menlo, monospace" font-size="12" font-weight="bold" fill="#141717" text-anchor="start">toolCallLoop</text>
+  <text x="175" y="16" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#6A737D" text-anchor="start">subgraph</text>
+  <text x="230" y="16" font-family="Roboto Mono, Menlo, monospace" font-size="10.5" font-weight="normal" fill="#5CA830" text-anchor="start">ResearchRequest → Report</text>
+  <rect x="86" y="22" width="130" height="38" rx="8" fill="#5CA830" stroke="none" stroke-width="0"/>
+  <text x="151" y="39.22" font-family="Roboto Mono, Menlo, monospace" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">callModel</text>
+  <text x="151" y="52.14" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#E3F2D6" text-anchor="middle">model call</text>
+  <rect x="86" y="80" width="144" height="38" rx="8" fill="#EBF0F0" stroke="#C9D3D3" stroke-width="1.5"/>
+  <text x="158" y="97.22" font-family="Roboto Mono, Menlo, monospace" font-size="13" font-weight="bold" fill="#141717" text-anchor="middle">executeToolCalls</text>
+  <text x="158" y="110.14" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6A737D" text-anchor="middle">tools</text>
+  <rect x="286" y="80" width="134" height="38" rx="8" fill="#5CA830" stroke="none" stroke-width="0"/>
+  <text x="353" y="97.22" font-family="Roboto Mono, Menlo, monospace" font-size="13" font-weight="bold" fill="#FFFFFF" text-anchor="middle">sendToolResults</text>
+  <text x="353" y="110.14" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#E3F2D6" text-anchor="middle">model call</text>
+  <rect x="458" y="16" width="112" height="50" rx="8" fill="#EBF0F0" stroke="#C9D3D3" stroke-width="1.5"/>
+  <text x="514" y="33" font-family="Roboto Mono, Menlo, monospace" font-size="13" font-weight="bold" fill="#141717" text-anchor="middle">guardrail</text>
+  <text x="514" y="46.5" font-family="Roboto Mono, Menlo, monospace" font-size="10.5" font-weight="normal" fill="#5CA830" text-anchor="middle">Report → Review</text>
+  <text x="514" y="59" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6A737D" text-anchor="middle">plain Java or Kotlin</text>
+  <rect x="458" y="86" width="112" height="50" rx="8" fill="#FFFFFF" stroke="#5CA830" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="514" y="103" font-family="Roboto Mono, Menlo, monospace" font-size="13" font-weight="bold" fill="#141717" text-anchor="middle">approve</text>
+  <text x="514" y="116.5" font-family="Roboto Mono, Menlo, monospace" font-size="10.5" font-weight="normal" fill="#5CA830" text-anchor="middle">Review → Report</text>
+  <text x="514" y="129" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" font-weight="normal" fill="#6A737D" text-anchor="middle">human, interrupt</text>
+  <rect x="622" y="27" width="56" height="28" rx="14" fill="#1B1F23" stroke="none" stroke-width="1.5"/>
+  <text x="650" y="45.5" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">END</text>
+  <polyline points="56,41 78,41" fill="none" stroke="#4A5258" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="86,41 76,46 76,36" fill="#4A5258"/>
+  <polyline points="216,41 450,41" fill="none" stroke="#4A5258" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="458,41 448,46 448,36" fill="#4A5258"/>
+  <text x="337" y="34" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#6A737D" text-anchor="middle">no tool calls</text>
+  <polyline points="130,60 130,72" fill="none" stroke="#4A5258" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="130,80 125,70 135,70" fill="#4A5258"/>
+  <text x="138" y="74" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#6A737D" text-anchor="start">tool calls</text>
+  <polyline points="230,91 278,91" fill="none" stroke="#4A5258" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="286,91 276,96 276,86" fill="#4A5258"/>
+  <polyline points="286,107 238,107" fill="none" stroke="#4A5258" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="230,107 240,102 240,112" fill="#4A5258"/>
+  <text x="258" y="133" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#6A737D" text-anchor="middle">tool calls</text>
+  <polyline points="420,99 444,99 444,41" fill="none" stroke="#4A5258" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <circle cx="444" cy="41" r="3.5" fill="#4A5258" stroke="none" stroke-width="1.5"/>
+  <polyline points="570,41 614,41" fill="none" stroke="#4A5258" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="622,41 612,46 612,36" fill="#4A5258"/>
+  <text x="596" y="34" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#6A737D" text-anchor="middle">clean</text>
+  <polyline points="514,66 514,78" fill="none" stroke="#4A5258" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="514,86 509,76 519,76" fill="#4A5258"/>
+  <text x="522" y="80" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#6A737D" text-anchor="start">flagged</text>
+  <polyline points="570,111 650,111 650,63" fill="none" stroke="#4A5258" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="650,55 655,65 645,65" fill="#4A5258"/>
+  <text x="610" y="104" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#6A737D" text-anchor="middle">approved</text>
+</svg>

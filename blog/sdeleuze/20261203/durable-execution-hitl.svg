@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="102" viewBox="0 0 680 102">
+  <text x="2" y="23" font-family="Roboto Mono, Menlo, monospace" font-size="14" font-weight="bold" fill="#141717" text-anchor="start">run 42</text>
+  <text x="2" y="38" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#6A737D" text-anchor="start">first attempt</text>
+  <text x="2" y="79" font-family="Roboto Mono, Menlo, monospace" font-size="14" font-weight="bold" fill="#141717" text-anchor="start">run 42</text>
+  <text x="2" y="94" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11.5" font-weight="normal" fill="#6A737D" text-anchor="start">resumed</text>
+  <rect x="86" y="7" width="100" height="34" rx="8" fill="#EBF0F0" stroke="#C9D3D3" stroke-width="1.5"/>
+  <text x="136" y="28.86" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#141717" text-anchor="middle">research ✓</text>
+  <rect x="230" y="7" width="100" height="34" rx="8" fill="#EBF0F0" stroke="#C9D3D3" stroke-width="1.5"/>
+  <text x="280" y="28.86" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#141717" text-anchor="middle">analyze ✓</text>
+  <rect x="374" y="7" width="100" height="34" rx="8" fill="#FFFFFF" stroke="#5CA830" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="417" y="28.86" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#141717" text-anchor="middle">approve</text>
+  <rect x="450" y="18.5" width="3.5" height="11" rx="1" fill="#5CA830" stroke="none"/>
+  <rect x="456" y="18.5" width="3.5" height="11" rx="1" fill="#5CA830" stroke="none"/>
+  <text x="488" y="29" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#5CA830" text-anchor="start">waiting for a human</text>
+  <polyline points="186,24 222,24" fill="none" stroke="#4A5258" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="230,24 220,29 220,19" fill="#4A5258"/>
+  <rect x="197.5" y="16.5" width="15" height="15" rx="2.5" fill="#5CA830" stroke="none" stroke-width="1.5"/>
+  <rect x="200.88" y="16.5" width="8.25" height="5.4" rx="0.8" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+  <rect x="201.25" y="25.12" width="7.5" height="4.2" rx="0.8" fill="#FFFFFF" fill-opacity="0.9" stroke="none" stroke-width="1.5"/>
+  <polyline points="330,24 366,24" fill="none" stroke="#4A5258" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="374,24 364,29 364,19" fill="#4A5258"/>
+  <rect x="341.5" y="16.5" width="15" height="15" rx="2.5" fill="#5CA830" stroke="none" stroke-width="1.5"/>
+  <rect x="344.88" y="16.5" width="8.25" height="5.4" rx="0.8" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+  <rect x="345.25" y="25.12" width="7.5" height="4.2" rx="0.8" fill="#FFFFFF" fill-opacity="0.9" stroke="none" stroke-width="1.5"/>
+  <rect x="86" y="63" width="100" height="34" rx="8" fill="#FFFFFF" stroke="#C9D3D3" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="136" y="84.86" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#A3ABB1" text-anchor="middle">research</text>
+  <rect x="230" y="63" width="100" height="34" rx="8" fill="#FFFFFF" stroke="#C9D3D3" stroke-width="1.5" stroke-dasharray="5 4"/>
+  <text x="280" y="84.86" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#A3ABB1" text-anchor="middle">analyze</text>
+  <rect x="374" y="63" width="100" height="34" rx="8" fill="#EBF0F0" stroke="#C9D3D3" stroke-width="1.5"/>
+  <text x="424" y="84.86" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#141717" text-anchor="middle">approve</text>
+  <rect x="502" y="63" width="100" height="34" rx="8" fill="#EBF0F0" stroke="#C9D3D3" stroke-width="1.5"/>
+  <text x="552" y="84.86" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="bold" fill="#141717" text-anchor="middle">publish</text>
+  <rect x="622" y="66" width="56" height="28" rx="14" fill="#1B1F23" stroke="none" stroke-width="1.5"/>
+  <text x="650" y="84.5" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="bold" fill="#FFFFFF" text-anchor="middle">END</text>
+  <polyline points="474,80 494,80" fill="none" stroke="#4A5258" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="502,80 492,85 492,75" fill="#4A5258"/>
+  <polyline points="602,80 614,80" fill="none" stroke="#4A5258" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+  <polygon points="622,80 612,85 612,75" fill="#4A5258"/>
+  <polyline points="349,33 349,80 366,80" fill="none" stroke="#5CA830" stroke-width="2" stroke-linejoin="round" stroke-linecap="butt" stroke-dasharray="4 3"/>
+  <polygon points="374,80 364,85 364,75" fill="#5CA830"/>
+  <rect x="88.5" y="46.5" width="11" height="11" rx="2.5" fill="#5CA830" stroke="none" stroke-width="1.5"/>
+  <rect x="90.97" y="46.5" width="6.05" height="3.96" rx="0.8" fill="#FFFFFF" stroke="none" stroke-width="1.5"/>
+  <rect x="91.25" y="52.83" width="5.5" height="3.08" rx="0.8" fill="#FFFFFF" fill-opacity="0.9" stroke="none" stroke-width="1.5"/>
+  <text x="106" y="56" font-family="Proxima Nova, Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" font-weight="normal" fill="#5CA830" text-anchor="start">checkpoint after every node</text>
+</svg>

@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 434" width="900" height="434" role="img" aria-label="Calling a remote agent from a graph">
+<rect width="900" height="434" fill="#ffffff"/>
+
+<style>
+text { font-family: -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #34302d; font-size: 13px; }
+.m { font-family: 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 12px; }
+.t { font-weight: 600; font-size: 13px; }
+.s { font-size: 11px; fill: #6b6560; }
+.cap { font-size: 12px; fill: #7a736d; font-style: italic; }
+.l { font-size: 11px; fill: #6b6560; paint-order: stroke; stroke: #ffffff; stroke-width: 5px; stroke-linejoin: round; }
+.hd { font-size: 12px; font-weight: 700; fill: #6b6560; letter-spacing: 0.5px; }
+</style>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34302d"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0903a"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+</defs>
+
+<circle cx="30" cy="62" r="7" fill="#6db33f"/>
+<rect x="60" y="32" width="110" height="60" rx="8" fill="#fdf2e3" stroke="#e0903a" stroke-width="1.6"/>
+<text x="115.0" y="57.0" text-anchor="middle" class="t m">forecast</text>
+<text x="115.0" y="73.0" text-anchor="middle" class="s">A2ARemoteAgent</text>
+<rect x="200" y="32" width="100" height="60" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="250.0" y="57.0" text-anchor="middle" class="t m">remember</text>
+<text x="250.0" y="73.0" text-anchor="middle" class="s">action</text>
+<rect x="330" y="32" width="100" height="60" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="380.0" y="57.0" text-anchor="middle" class="t m">approve</text>
+<text x="380.0" y="73.0" text-anchor="middle" class="s">interrupt</text>
+<rect x="460" y="32" width="100" height="60" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="510.0" y="57.0" text-anchor="middle" class="t m">pack</text>
+<text x="510.0" y="73.0" text-anchor="middle" class="s">model call</text>
+<circle cx="600" cy="62" r="8" fill="#fff" stroke="#34302d" stroke-width="1.6"/><circle cx="600" cy="62" r="4" fill="#34302d"/>
+<polyline points="37,62 60,62" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="170,62 200,62" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="300,62 330,62" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="430,62 460,62" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="560,62 592,62" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="330" y="132" text-anchor="start" class="m">Graph&lt;Trip, PackingList&gt;</text>
+<polyline points="115,92 115,170" fill="none" stroke="#34302d" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+<text x="125" y="140" text-anchor="start" class="s">inside the node</text>
+<rect x="20" y="170" width="860" height="180" rx="10" fill="none" stroke="#b8b2ac" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="32" y="188" class="hd">A2ARemoteAgent&lt;Trip, Forecast&gt;</text>
+<rect x="40" y="215" width="170" height="80" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="125.0" y="244.0" text-anchor="middle" class="t">input converter</text>
+<text x="125.0" y="260.0" text-anchor="middle" class="s">Trip  →  DataPart</text>
+<text x="125.0" y="274.0" text-anchor="middle" class="s">(a String is a TextPart)</text>
+<rect x="250" y="215" width="170" height="80" rx="8" fill="#fdf2e3" stroke="#e0903a" stroke-width="1.6"/>
+<text x="335.0" y="244.0" text-anchor="middle" class="t">A2A client</text>
+<text x="335.0" y="260.0" text-anchor="middle" class="s">JSON-RPC by default</text>
+<text x="335.0" y="274.0" text-anchor="middle" class="s">configureClient(..) to change</text>
+<rect x="460" y="215" width="170" height="80" rx="8" fill="#fdf2e3" stroke="#e0903a" stroke-width="1.6"/>
+<text x="545.0" y="244.0" text-anchor="middle" class="t">remote task</text>
+<text x="545.0" y="260.0" text-anchor="middle" class="s">streamed when the run streams</text>
+<text x="545.0" y="274.0" text-anchor="middle" class="s">otherwise a blocking call</text>
+<rect x="670" y="215" width="190" height="80" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="765.0" y="244.0" text-anchor="middle" class="t">output converter</text>
+<text x="765.0" y="260.0" text-anchor="middle" class="s">artifacts  →  Forecast</text>
+<text x="765.0" y="274.0" text-anchor="middle" class="s">(default: text of the artifact)</text>
+<polyline points="210,255 250,255" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="420,255 460,255" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="630,255 670,255" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="450" y="330" text-anchor="middle" class="s">A failed, rejected or canceled task fails the run. Canceling the run cancels the task.</text>
+<text x="450.0" y="418" text-anchor="middle" class="cap">The remote call is hidden inside one node: convert, call, convert back.</text>
+</svg>

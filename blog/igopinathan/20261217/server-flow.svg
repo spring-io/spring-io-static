@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 384" width="900" height="384" role="img" aria-label="How a request reaches an exposed agent">
+<rect width="900" height="384" fill="#ffffff"/>
+
+<style>
+text { font-family: -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #34302d; font-size: 13px; }
+.m { font-family: 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 12px; }
+.t { font-weight: 600; font-size: 13px; }
+.s { font-size: 11px; fill: #6b6560; }
+.cap { font-size: 12px; fill: #7a736d; font-style: italic; }
+.l { font-size: 11px; fill: #6b6560; paint-order: stroke; stroke: #ffffff; stroke-width: 5px; stroke-linejoin: round; }
+.hd { font-size: 12px; font-weight: 700; fill: #6b6560; letter-spacing: 0.5px; }
+</style>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34302d"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0903a"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+</defs>
+
+<rect x="20" y="50" width="220" height="56" rx="8" fill="#fdf2e3" stroke="#e0903a" stroke-width="1.6"/>
+<text x="130.0" y="73.0" text-anchor="middle" class="t">JSON-RPC</text>
+<text x="130.0" y="89.0" text-anchor="middle" class="s">POST on the interface url</text>
+<rect x="20" y="130" width="220" height="56" rx="8" fill="#fdf2e3" stroke="#e0903a" stroke-width="1.6"/>
+<text x="130.0" y="153.0" text-anchor="middle" class="t">HTTP+JSON</text>
+<text x="130.0" y="169.0" text-anchor="middle" class="s">/message:send, /tasks/{id} ...</text>
+<rect x="20" y="210" width="220" height="56" rx="8" fill="#fdf2e3" stroke="#e0903a" stroke-width="1.6"/>
+<text x="130.0" y="233.0" text-anchor="middle" class="t">gRPC</text>
+<text x="130.0" y="249.0" text-anchor="middle" class="s">A2AGrpcService, own port</text>
+<rect x="290" y="36" width="260" height="250" rx="10" fill="none" stroke="#b8b2ac" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="302" y="54" class="hd">AdvertisedAgent  (one bean per agent)</text>
+<rect x="310" y="66" width="220" height="70" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="420.0" y="90.0" text-anchor="middle" class="t m">RequestHandler</text>
+<text x="420.0" y="106.0" text-anchor="middle" class="s">one task store, shared by</text>
+<text x="420.0" y="120.0" text-anchor="middle" class="s">all the transports of the agent</text>
+<rect x="310" y="170" width="220" height="90" rx="8" fill="#f4f2f0" stroke="#b8b2ac" stroke-width="1.6"/>
+<text x="420.0" y="198.0" text-anchor="middle" class="t m">AgentCard</text>
+<text x="420.0" y="214.0" text-anchor="middle" class="s">interfaces tell where each</text>
+<text x="420.0" y="228.0" text-anchor="middle" class="s">transport is served</text>
+<text x="420.0" y="242.0" text-anchor="middle" class="s">GET /.well-known/agent-card.json</text>
+<polyline points="240,78 275,78 275,101 310,101" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="240,158 275,158 275,101 310,101" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="240,238 275,238 275,101 310,101" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="620" y="36" width="250" height="62" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="745.0" y="62.0" text-anchor="middle" class="t m">AgentExecutorAdapter</text>
+<text x="745.0" y="78.0" text-anchor="middle" class="s">A2A SDK AgentExecutor</text>
+<rect x="620" y="138" width="250" height="70" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="745.0" y="156.0" text-anchor="middle" class="t m">ConvertingAgent</text>
+<text x="745.0" y="172.0" text-anchor="middle" class="s">parts  ↔  your domain types</text>
+<text x="745.0" y="186.0" text-anchor="middle" class="s">your converters only if the</text>
+<text x="745.0" y="200.0" text-anchor="middle" class="s">defaults do not fit</text>
+<rect x="620" y="240" width="250" height="62" rx="8" fill="#ffffff" stroke="#34302d" stroke-width="1.6"/>
+<text x="745.0" y="266.0" text-anchor="middle" class="t m">Agent&lt;Trip, Forecast&gt;</text>
+<text x="745.0" y="282.0" text-anchor="middle" class="s">the agent you write</text>
+<polyline points="530,101 575,101 575,67 620,67" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="745,98 745,138" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="745,208 745,240" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="290" y="324" width="16" height="12" rx="3" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.4"/>
+<text x="314" y="334" text-anchor="start" class="s">provided: nothing to implement</text>
+<rect x="520" y="324" width="16" height="12" rx="3" fill="#ffffff" stroke="#34302d" stroke-width="1.4"/>
+<text x="544" y="334" text-anchor="start" class="s">yours</text>
+<text x="450.0" y="368" text-anchor="middle" class="cap">Apart from your agent, and converters when the defaults do not fit, there is nothing to implement.</text>
+</svg>

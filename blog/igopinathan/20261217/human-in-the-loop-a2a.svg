@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 434" width="900" height="434" role="img" aria-label="Human in the loop across two services">
+<rect width="900" height="434" fill="#ffffff"/>
+
+<style>
+text { font-family: -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #34302d; font-size: 13px; }
+.m { font-family: 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 12px; }
+.t { font-weight: 600; font-size: 13px; }
+.s { font-size: 11px; fill: #6b6560; }
+.cap { font-size: 12px; fill: #7a736d; font-style: italic; }
+.l { font-size: 11px; fill: #6b6560; paint-order: stroke; stroke: #ffffff; stroke-width: 5px; stroke-linejoin: round; }
+.hd { font-size: 12px; font-weight: 700; fill: #6b6560; letter-spacing: 0.5px; }
+</style>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34302d"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0903a"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+</defs>
+
+<rect x="10" y="24" width="880" height="150" rx="10" fill="none" stroke="#b8b2ac" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="878" y="44" text-anchor="end" class="hd">CALLER  (TRIP SERVICE)</text>
+<rect x="10" y="214" width="880" height="150" rx="10" fill="none" stroke="#b8b2ac" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="878" y="356" text-anchor="end" class="hd">REMOTE AGENT  (WEATHER SERVICE)</text>
+<rect x="20" y="66" width="160" height="70" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="100.0" y="90.0" text-anchor="middle" class="t m">result(trip)</text>
+<text x="100.0" y="106.0" text-anchor="middle" class="s">sends a message,</text>
+<text x="100.0" y="120.0" text-anchor="middle" class="s">creates the task</text>
+<rect x="370" y="66" width="160" height="70" rx="8" fill="#fdf2e3" stroke="#e0903a" stroke-width="1.6"/>
+<text x="450.0" y="90.0" text-anchor="middle" class="t">run interrupted</text>
+<text x="450.0" y="106.0" text-anchor="middle" class="s">the question is the</text>
+<text x="450.0" y="120.0" text-anchor="middle" class="s">payload</text>
+<rect x="545" y="66" width="160" height="70" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="625.0" y="96.0" text-anchor="middle" class="t">a human answers</text>
+<text x="625.0" y="112.0" text-anchor="middle" class="s">and replies</text>
+<rect x="720" y="66" width="160" height="70" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="800.0" y="96.0" text-anchor="middle" class="t m">resumeResult</text>
+<text x="800.0" y="112.0" text-anchor="middle" class="s">(runId, answer)</text>
+<rect x="195" y="254" width="160" height="70" rx="8" fill="#fdf2e3" stroke="#e0903a" stroke-width="1.6"/>
+<text x="275.0" y="278.0" text-anchor="middle" class="t m">confirm</text>
+<text x="275.0" y="294.0" text-anchor="middle" class="s">a node of the remote</text>
+<text x="275.0" y="308.0" text-anchor="middle" class="s">agent, interrupts the run</text>
+<rect x="720" y="254" width="160" height="70" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="800.0" y="278.0" text-anchor="middle" class="t">run resumes</text>
+<text x="800.0" y="294.0" text-anchor="middle" class="s">from its checkpoint,</text>
+<text x="800.0" y="308.0" text-anchor="middle" class="s">task completed</text>
+<polygon points="417,279 427,289 417,299 407,289" fill="#34302d"/>
+<text x="417" y="322" text-anchor="middle" class="s">remote checkpoint</text>
+<text x="417" y="336" text-anchor="middle" class="s">task: input-required</text>
+<polyline points="100.0,136 100.0,289 195,289" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="429,289 450.0,289 450.0,136" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="530,101 545,101" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="705,101 720,101" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="800.0,136 800.0,254" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="808.0" y="200" text-anchor="start" class="l">same task</text>
+<text x="462.0" y="200" text-anchor="start" class="l">the run is paused, nothing is running</text>
+<polygon points="450.0,149 459.0,158 450.0,167 441.0,158" fill="#34302d"/>
+<text x="466.0" y="162" text-anchor="start" class="l">local checkpoint</text>
+<text x="22" y="356" text-anchor="start" class="s">CheckpointFeature is enabled on both agents</text>
+<text x="450.0" y="418" text-anchor="middle" class="cap">An interruption in the remote agent puts its task in the input-required state, and the answer resumes the same run.</text>
+</svg>

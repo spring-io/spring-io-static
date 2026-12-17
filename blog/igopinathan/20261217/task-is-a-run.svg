@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 394" width="900" height="394" role="img" aria-label="The mapping between A2A concepts and Spring AI Agent concepts">
+<rect width="900" height="394" fill="#ffffff"/>
+
+<style>
+text { font-family: -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #34302d; font-size: 13px; }
+.m { font-family: 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 12px; }
+.t { font-weight: 600; font-size: 13px; }
+.s { font-size: 11px; fill: #6b6560; }
+.cap { font-size: 12px; fill: #7a736d; font-style: italic; }
+.l { font-size: 11px; fill: #6b6560; paint-order: stroke; stroke: #ffffff; stroke-width: 5px; stroke-linejoin: round; }
+.hd { font-size: 12px; font-weight: 700; fill: #6b6560; letter-spacing: 0.5px; }
+</style>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34302d"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0903a"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+</defs>
+
+<text x="190" y="34" text-anchor="middle" class="hd">A2A</text>
+<text x="710" y="34" text-anchor="middle" class="hd">SPRING AI AGENT</text>
+<rect x="30" y="54" width="320" height="46" rx="8" fill="#fdf2e3" stroke="#e0903a" stroke-width="1.6"/>
+<text x="190.0" y="72.0" text-anchor="middle" class="t m">contextId</text>
+<text x="190.0" y="88.0" text-anchor="middle" class="s">groups related tasks</text>
+<rect x="580" y="54" width="260" height="46" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="710.0" y="72.0" text-anchor="middle" class="t m">session id</text>
+<text x="710.0" y="88.0" text-anchor="middle" class="s">correlates runs that belong together</text>
+<polyline points="350,77 580,77" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="465" y="72" text-anchor="middle" class="l">=</text>
+<rect x="30" y="112" width="320" height="46" rx="8" fill="#fdf2e3" stroke="#e0903a" stroke-width="1.6"/>
+<text x="190.0" y="130.0" text-anchor="middle" class="t m">task</text>
+<text x="190.0" y="146.0" text-anchor="middle" class="s">one unit of work</text>
+<rect x="580" y="112" width="260" height="46" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="710.0" y="130.0" text-anchor="middle" class="t m">run</text>
+<text x="710.0" y="146.0" text-anchor="middle" class="s">completes, even if interrupted or retried</text>
+<polyline points="350,135 580,135" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="465" y="130" text-anchor="middle" class="l">=</text>
+<rect x="30" y="170" width="320" height="46" rx="8" fill="#fdf2e3" stroke="#e0903a" stroke-width="1.6"/>
+<text x="190.0" y="188.0" text-anchor="middle" class="t m">server state: input-required</text>
+<text x="190.0" y="204.0" text-anchor="middle" class="s">the agent needs an answer</text>
+<rect x="580" y="170" width="260" height="46" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="710.0" y="188.0" text-anchor="middle" class="t m">interrupted run</text>
+<text x="710.0" y="204.0" text-anchor="middle" class="s">InteractionRequiredException</text>
+<polyline points="350,193 580,193" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="465" y="188" text-anchor="middle" class="l">=</text>
+<rect x="30" y="228" width="320" height="46" rx="8" fill="#fdf2e3" stroke="#e0903a" stroke-width="1.6"/>
+<text x="190.0" y="246.0" text-anchor="middle" class="t m">client sends message on the same task</text>
+<text x="190.0" y="262.0" text-anchor="middle" class="s">the answer</text>
+<rect x="580" y="228" width="260" height="46" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="710.0" y="246.0" text-anchor="middle" class="t m">resumed run</text>
+<text x="710.0" y="262.0" text-anchor="middle" class="s">continues with the answer</text>
+<polyline points="350,251 580,251" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="465" y="246" text-anchor="middle" class="l">=</text>
+<rect x="30" y="286" width="320" height="46" rx="8" fill="#fdf2e3" stroke="#e0903a" stroke-width="1.6"/>
+<text x="190.0" y="304.0" text-anchor="middle" class="t m">artifacts</text>
+<text x="190.0" y="320.0" text-anchor="middle" class="s">the result of the task</text>
+<rect x="580" y="286" width="260" height="46" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="710.0" y="304.0" text-anchor="middle" class="t m">output  O</text>
+<text x="710.0" y="320.0" text-anchor="middle" class="s">converted with an outputConverter</text>
+<polyline points="350,309 580,309" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="465" y="304" text-anchor="middle" class="l">=</text>
+<text x="450.0" y="378" text-anchor="middle" class="cap">A task is a run: a task in the input-required state is an interrupted run, and the answer resumes it.</text>
+</svg>

@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 324" width="900" height="324" role="img" aria-label="A trip service discovering the Agent Card of a weather service, then calling its agent">
+<rect width="900" height="324" fill="#ffffff"/>
+
+<style>
+text { font-family: -apple-system, 'Helvetica Neue', Helvetica, Arial, sans-serif; fill: #34302d; font-size: 13px; }
+.m { font-family: 'SFMono-Regular', Menlo, Consolas, monospace; font-size: 12px; }
+.t { font-weight: 600; font-size: 13px; }
+.s { font-size: 11px; fill: #6b6560; }
+.cap { font-size: 12px; fill: #7a736d; font-style: italic; }
+.l { font-size: 11px; fill: #6b6560; paint-order: stroke; stroke: #ffffff; stroke-width: 5px; stroke-linejoin: round; }
+.hd { font-size: 12px; font-weight: 700; fill: #6b6560; letter-spacing: 0.5px; }
+</style>
+<defs>
+<marker id="ah" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#34302d"/></marker>
+<marker id="ao" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#e0903a"/></marker>
+<marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0,0 L10,5 L0,10 z" fill="#c0392b"/></marker>
+</defs>
+
+<rect x="20" y="20" width="400" height="250" rx="10" fill="none" stroke="#b8b2ac" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="32" y="38" class="hd">TRIP SERVICE: CALLING A REMOTE AGENT</text>
+<text x="40" y="64" text-anchor="start" class="m">Agent&lt;Trip, PackingList&gt;</text>
+<rect x="40" y="90" width="110" height="64" rx="8" fill="#fdf2e3" stroke="#e0903a" stroke-width="1.6"/>
+<text x="95.0" y="111.0" text-anchor="middle" class="t m">forecast</text>
+<text x="95.0" y="127.0" text-anchor="middle" class="s">A2ARemoteAgent</text>
+<text x="95.0" y="141.0" text-anchor="middle" class="s">built from the card</text>
+<rect x="180" y="90" width="90" height="64" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="225.0" y="117.0" text-anchor="middle" class="t m">approve</text>
+<text x="225.0" y="133.0" text-anchor="middle" class="s">interrupt</text>
+<rect x="300" y="90" width="100" height="64" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="350.0" y="117.0" text-anchor="middle" class="t m">pack</text>
+<text x="350.0" y="133.0" text-anchor="middle" class="s">model call</text>
+<polyline points="150,122 180,122" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<polyline points="270,122 300,122" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<rect x="480" y="20" width="400" height="250" rx="10" fill="none" stroke="#b8b2ac" stroke-width="1.5" stroke-dasharray="6 4"/>
+<text x="492" y="38" class="hd">WEATHER SERVICE: EXPOSING AN AGENT</text>
+<rect x="510" y="52" width="340" height="62" rx="8" fill="#f1f8ec" stroke="#6db33f" stroke-width="1.6"/>
+<text x="680.0" y="78.0" text-anchor="middle" class="t m">Agent&lt;Trip, Forecast&gt;</text>
+<text x="680.0" y="94.0" text-anchor="middle" class="s">the forecaster</text>
+<rect x="510" y="154" width="200" height="56" rx="8" fill="#fdf2e3" stroke="#e0903a" stroke-width="1.6"/>
+<text x="610.0" y="177.0" text-anchor="middle" class="t m">AdvertisedAgent</text>
+<text x="610.0" y="193.0" text-anchor="middle" class="s">JSON-RPC  ·  HTTP+JSON  ·  gRPC</text>
+<rect x="730" y="154" width="120" height="56" rx="8" fill="#ffffff" stroke="#34302d" stroke-width="1.6"/>
+<text x="790.0" y="171.0" text-anchor="middle" class="t">Agent Card</text>
+<text x="790.0" y="187.0" text-anchor="middle" class="s">/.well-known/</text>
+<text x="790.0" y="201.0" text-anchor="middle" class="s">agent-card.json</text>
+<polyline points="610,154 610,114" fill="none" stroke="#34302d" stroke-width="1.6" marker-end="url(#ah)"/>
+<text x="620" y="138" text-anchor="start" class="s">runs</text>
+<polyline points="65,154 65,240 790,240 790,210" fill="none" stroke="#34302d" stroke-width="1.6" stroke-dasharray="5 4" marker-end="url(#ah)"/>
+<text x="270" y="254" text-anchor="middle" class="l">1  discover once, then cached</text>
+<polyline points="125,154 125,225 610,225 610,210" fill="none" stroke="#e0903a" stroke-width="1.6" marker-end="url(#ao)"/>
+<text x="270" y="219" text-anchor="middle" class="l">2  A2A requests: messages and tasks</text>
+<text x="450.0" y="308" text-anchor="middle" class="cap">The trip service reads the Agent Card of the weather service once, then calls its agent without needing to know how it is built.</text>
+</svg>
